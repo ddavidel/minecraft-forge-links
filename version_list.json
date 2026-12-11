@@ -1,4 +1,6 @@
 {
+    "26.4-67.0.2": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4-67.0.2/forge-26.4-67.0.2-installer.jar",
+    "26.4-67.0.1": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4-67.0.1/forge-26.4-67.0.1-installer.jar",
     "26.4-67.0.0": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4-67.0.0/forge-26.4-67.0.0-installer.jar",
     "26.3-66.1.11": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.3-66.1.11/forge-26.3-66.1.11-installer.jar",
     "26.3-66.1.10": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.3-66.1.10/forge-26.3-66.1.10-installer.jar",
